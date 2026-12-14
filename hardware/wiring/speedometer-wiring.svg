@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980"><rect width="1400" height="980" fill="#f7f9fc"/><style>text{font-family:Arial,sans-serif;fill:#1e293b} .title{font-size:30px;font-weight:bold}.label{font-size:19px}.small{font-size:16px}.board{fill:#e5ede8;stroke:#496356;stroke-width:2}</style>
+<text x="45" y="50" class="title">RC GPS Speedometer — wiring</text>
+<text x="45" y="82" class="small">Reported hardware connections • functional terminals, not package pin positions</text>
+<rect x="45" y="175" width="195" height="140" rx="12" class="board"/>
+<text x="63" y="210" class="label">1S LiPo</text>
+<text x="65" y="240" class="label">Up to 4.2 V</text>
+<text x="165" y="275" class="label">+</text>
+<text x="165" y="300" class="label">−</text>
+<rect x="500" y="175" width="180" height="140" rx="12" class="board"/>
+<text x="518" y="210" class="label">HT7833</text>
+<text x="512" y="245" class="label">IN</text>
+<text x="623" y="245" class="label">OUT</text>
+<text x="553" y="297" class="label">GND</text>
+<rect x="1090" y="175" width="260" height="285" rx="12" class="board"/>
+<text x="1108" y="210" class="label">ESP-12E</text>
+<text x="1105" y="245" class="label">VCC · 3.3 V</text>
+<text x="1105" y="315" class="label">A0 / TOUT</text>
+<text x="1105" y="385" class="label">RX / GPIO3</text>
+<text x="1105" y="440" class="label">GND</text>
+<rect x="45" y="510" width="235" height="170" rx="12" class="board"/>
+<text x="63" y="545" class="label">GPS module</text>
+<text x="65" y="570" class="label">Power input</text>
+<text x="65" y="610" class="label">TX · 115200 baud</text>
+<text x="65" y="655" class="label">GND</text>
+<path d="M240 270 H300 V135 H335" fill="none" stroke="#d94343" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M335 135 L375 112" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M390 135 H450 V240 H500" fill="none" stroke="#d94343" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="335" cy="135" r="6" fill="#475569"/>
+<circle cx="390" cy="135" r="6" fill="#475569"/>
+<text x="305" y="100" class="small">Power switch</text>
+<text x="470" y="130" class="small">Battery +</text>
+<path d="M450 135 V495 H305 V565 H280" fill="none" stroke="#d94343" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="450" cy="135" r="6" fill="#d94343"/>
+<path d="M680 240 H1090" fill="none" stroke="#d5821c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="735" y="220" class="small">Regulated 3.3 V</text>
+<path d="M760 240 V375" fill="none" stroke="#d5821c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="760" cy="240" r="6" fill="#d5821c"/>
+<path d="M738 375 H782" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M738 397 H782" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M760 397 V455" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M920 240 V375" fill="none" stroke="#d5821c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="920" cy="240" r="6" fill="#d5821c"/>
+<path d="M898 375 H942" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M898 397 H942" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M920 397 V455" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="718" y="356" class="label">+</text>
+<text x="780" y="420" class="small">1000 µF</text>
+<text x="780" y="445" class="small">+ OUT / − GND</text>
+<text x="940" y="278" class="small">≈100 nF ceramic</text>
+<text x="940" y="298" class="small">Value to confirm</text>
+<path d="M450 240 V520" fill="none" stroke="#d94343" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="450" cy="240" r="6" fill="#d94343"/>
+<rect x="437" y="520" width="26" height="65" fill="#ead9b3" stroke="#685b43" stroke-width="2"/>
+<text x="490" y="550" class="label">390 kΩ · 1%</text>
+<path d="M450 585 V675" fill="none" stroke="#8652b2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="450" cy="625" r="6" fill="#8652b2"/>
+<path d="M450 625 H1010 V310 H1090" fill="none" stroke="#8652b2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="540" y="614" class="small">ADC sense · 0.857 V at 4.2 V battery</text>
+<rect x="437" y="675" width="26" height="65" fill="#ead9b3" stroke="#685b43" stroke-width="2"/>
+<text x="490" y="710" class="label">100 kΩ · 1%</text>
+<path d="M450 740 V825" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280 605 H340 V485 H1045 V380 H1090" fill="none" stroke="#287fb8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625" y="509" class="small">GPS TX → ESP RX · one-way UART</text>
+<path d="M240 295 H255 V345 H25 V825 H1275 V460" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M575 315 V350" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 680 V825" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 825 H25" fill="none" stroke="#475569" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="145" cy="825" r="6" fill="#475569"/>
+<circle cx="25" cy="825" r="6" fill="#475569"/>
+<circle cx="450" cy="825" r="6" fill="#475569"/>
+
+
+
+<circle cx="1275" cy="825" r="6" fill="#475569"/>
+<text x="510" y="855" class="label">COMMON GROUND · battery − / regulator / ESP / GPS</text>
+<text x="45" y="905" class="small">GPS power input must accept full battery voltage; TX must use ESP-compatible 3.3 V logic.</text>
+<text x="45" y="932" class="small">Bare ESP ADC: 0–1.0 V. No capacitor is fitted at A0. Dots indicate junctions; all ground symbols connect to common GND.</text>
+<text x="45" y="959" class="small">ESP boot/enable wiring, LED and other module support components are not shown.</text>
+<path d="M555 350 H595" stroke="#475569" stroke-width="3"/>
+<path d="M562 358 H588" stroke="#475569" stroke-width="3"/>
+<path d="M569 366 H581" stroke="#475569" stroke-width="3"/>
+<path d="M740 455 H780" stroke="#475569" stroke-width="3"/>
+<path d="M747 463 H773" stroke="#475569" stroke-width="3"/>
+<path d="M754 471 H766" stroke="#475569" stroke-width="3"/>
+<path d="M900 455 H940" stroke="#475569" stroke-width="3"/>
+<path d="M907 463 H933" stroke="#475569" stroke-width="3"/>
+<path d="M914 471 H926" stroke="#475569" stroke-width="3"/></svg>
